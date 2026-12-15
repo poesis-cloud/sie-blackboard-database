@@ -16,8 +16,8 @@ service:
   annotations: {}
 
 postgres:
-  user: sis
-  database: sis_blackboard
+  user: sie
+  database: sie_blackboard
   existingSecret: ""
   extensions: []
 
