@@ -1,6 +1,6 @@
 apiVersion: v2
-name: sis-blackboard-database
-description: PostgreSQL for the SIS Blackboard Manager (DBM) substrate store
+name: sie-blackboard-database
+description: PostgreSQL for the SIE Blackboard Manager (DBM) substrate store
 type: application
 version: 0.1.0
 appVersion: "16.3"

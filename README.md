@@ -1,13 +1,13 @@
-# SIS Blackboard Database (Helm Chart)
+# SIE Blackboard Database (Helm Chart)
 
-[![CI](https://github.com/poesis-cloud/sis-blackboard-database/actions/workflows/ci.yaml/badge.svg)](https://github.com/poesis-cloud/sis-blackboard-database/actions/workflows/ci.yaml)
-[![Release](https://img.shields.io/github/v/release/poesis-cloud/sis-blackboard-database)](https://github.com/poesis-cloud/sis-blackboard-database/releases/latest)
+[![CI](https://github.com/poesis-cloud/sie-blackboard-database/actions/workflows/ci.yaml/badge.svg)](https://github.com/poesis-cloud/sie-blackboard-database/actions/workflows/ci.yaml)
+[![Release](https://img.shields.io/github/v/release/poesis-cloud/sie-blackboard-database)](https://github.com/poesis-cloud/sie-blackboard-database/releases/latest)
 [![Helm](https://img.shields.io/badge/Helm-chart-0F1689?logo=helm&logoColor=white)](ops/helm/Chart.yaml)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-16-4169E1?logo=postgresql&logoColor=white)](ops/helm/Chart.yaml)
 [![License: BUSL-1.1](https://img.shields.io/badge/license-BUSL--1.1-blue)](LICENSE)
 
 This module packages the PostgreSQL backing store for the
-**[SIS Blackboard Manager](../sis-blackboard-manager/)**
+**[SIE Blackboard Manager](../sie-blackboard-manager/)**
 (DBM) as a Helm chart.
 
 The Blackboard Database persists the DBM substrate model:
@@ -16,7 +16,7 @@ passive store of facts — vendor-posted contributions are validated
 per-slot and frozen on seal; this database is what holds them durably,
 including the byte-stable sealed contribution stream that vendor-side
 reducers replay against. See the DBM data model in
-[blackboard.puml](../sis-blackboard-manager/def/blackboard/blackboard.puml).
+[blackboard.puml](../sie-blackboard-manager/def/blackboard/blackboard.puml).
 
 ## What's in here
 

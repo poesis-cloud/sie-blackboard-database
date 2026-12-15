@@ -1,4 +1,4 @@
-# SIS Blackboard Database deployables
+# SIE Blackboard Database deployables
 
 This folder contains ops/runtime assets for the Blackboard Database service.
 
@@ -13,9 +13,9 @@ Chart path:
 Install with defaults:
 
 ```bash
-helm upgrade --install sis-blackboard-database \
-  sis/sis-blackboard-database/ops/helm \
-  -n sis --create-namespace
+helm upgrade --install sie-blackboard-database \
+  sie/sie-blackboard-database/ops/helm \
+  -n sie --create-namespace
 ```
 
 Environment values:
@@ -30,10 +30,10 @@ target environment.
 Recommended deploy command:
 
 ```bash
-helm upgrade --install sis-blackboard-database \
-  sis/sis-blackboard-database/ops/helm \
-  -n sis --create-namespace \
-  -f sis/sis-blackboard-database/ops/helm/environments/preprod/values.yaml \
+helm upgrade --install sie-blackboard-database \
+  sie/sie-blackboard-database/ops/helm \
+  -n sie --create-namespace \
+  -f sie/sie-blackboard-database/ops/helm/environments/preprod/values.yaml \
   --set-string secrets.DB_PASSWORD="$DB_PASSWORD"
 ```
 
